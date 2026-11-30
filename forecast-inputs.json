@@ -1,0 +1,71 @@
+{
+  "open_prs": 63280,
+  "observed_utc": "2026-11-30T19:19Z",
+  "batch_checks_per_hour_64": 743.5418275624276,
+  "weeks": {
+    "Latest hour repeated": {
+      "arrivals_per_hour": 462,
+      "closures_per_hour": 800,
+      "days_to_zero": 7.800788954635109,
+      "open_weeks_0_4": [
+        63280,
+        6496,
+        0,
+        0,
+        0
+      ]
+    },
+    "Six-hour average repeated": {
+      "arrivals_per_hour": 1223.0,
+      "closures_per_hour": 1063.3333333333333,
+      "days_to_zero": null,
+      "open_weeks_0_4": [
+        63280,
+        90104,
+        116928,
+        143752,
+        170576
+      ]
+    },
+    "462 arrivals, 100% close": {
+      "arrivals_per_hour": 462,
+      "closures_per_hour": 743.5418275624276,
+      "days_to_zero": 9.3650975043203,
+      "open_weeks_0_4": [
+        63280,
+        15981,
+        0,
+        0,
+        0
+      ]
+    },
+    "462 arrivals, 80% close": {
+      "arrivals_per_hour": 462,
+      "closures_per_hour": 594.8334620499421,
+      "days_to_zero": 19.849416148435136,
+      "open_weeks_0_4": [
+        63280,
+        40964,
+        18648,
+        0,
+        0
+      ]
+    },
+    "1,223 arrivals, 100% close": {
+      "arrivals_per_hour": 1223.0,
+      "closures_per_hour": 743.5418275624276,
+      "days_to_zero": null,
+      "open_weeks_0_4": [
+        63280,
+        143829,
+        224378,
+        304927,
+        385476
+      ]
+    }
+  },
+  "daily": {
+    "created": 47932,
+    "closed": 20512
+  }
+}
