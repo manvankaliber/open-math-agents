@@ -1,0 +1,32 @@
+{
+  "distinct_batch_verdicts": 3484,
+  "worker_jobs": 256,
+  "occupied_batch_worker_hours": 299.8836,
+  "checkout_plus_cache_batch_hours": 5.622777777777777,
+  "earlier_individual_pass_before_batch_job_start": 630,
+  "setup_seconds_per_raw_individual_run": 78.372,
+  "setup_seconds_per_distinct_batch_verdict": 5.809988518943743,
+  "open_heads_with_no_matched_receipt": 20834,
+  "same_head_and_merge_ref_listed": 14500,
+  "share_of_greens_visible_at_check_time": "unknown; matched against later merger snapshot e581feecd92300953025d3e34d1b09a472cb5192",
+  "model": {
+    "workers": 64,
+    "assumed_new_unchecked_revisions_per_hour": 462,
+    "useful_checks_per_hour_before_after": [
+      609.0896601214605,
+      743.5418275624276
+    ],
+    "setup_hours_individual_vs_batch_for_20834": [
+      453.55618,
+      33.623694667687204
+    ],
+    "hours_for_20834_before_after": [
+      141.64149936029597,
+      73.9996617212424
+    ],
+    "hours_for_14500_before_after": [
+      98.57932901623748,
+      51.50211649025702
+    ]
+  }
+}
